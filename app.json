@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "react-native-use-device-feature-app",
+    "slug": "react-native-use-device-feature-app",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "scheme": "reactnativeusedevicefeatureapp",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.reactnativeusedevicefeatureapp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.reactnativeusedevicefeatureapp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-asset",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#ffffff",
+          "image": "./assets/splash-icon.png"
+        }
+      ]
+    ]
+  }
+}
